@@ -1,6 +1,6 @@
-<!-- Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 -->
+<!-- Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 -->
 
-![Animated Omniscient Labs ASCII logo](./assets/omniscient-labs-ascii.svg)
+![Omniscient Labs](./assets/omniscient-labs-header.svg)
 
 # Dhruv Gupta
 
